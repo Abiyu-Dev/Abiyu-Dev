@@ -1,8 +1,20 @@
-# Hi, I'm Abiyu Misganaw
+# Hi, I'm Abiyu Misganaw 👋
 
-### Python Developer | Django REST Framework | Machine Learning
+### Python Developer | Backend Engineer | Django REST Framework | Machine Learning
 
-I build backend systems, REST APIs, and intelligent applications using Python. I'm interested in designing scalable software, solving real-world problems, and integrating machine learning into practical applications.
+I'm a developer passionate about building backend systems, REST APIs, and AI-powered applications.
+
+I enjoy solving real-world problems through software engineering, exploring machine learning, and building applications that combine backend technologies with intelligent solutions.
+
+- 🔭 Working on backend systems and AI-powered applications.
+- 🌱 Improving my skills in Machine Learning, Django REST Framework, and Software Architecture.
+- 💻 Interested in Backend Engineering, AI, and API Development.
+- 🚀 Always learning and building something new.
+- ☕ Support my work: [Buy Me a Coffee](https://buymeacoffee.com/abiyudev)
+
+---
+
+## 🧑‍💻 About Me
 
 ```python
 class Developer:
@@ -16,11 +28,12 @@ class Developer:
         ]
         self.languages = ["Python", "JavaScript"]
         self.backend = ["Django", "Django REST Framework"]
+        self.databases = ["PostgreSQL", "SQLite"]
         self.interests = [
             "Backend Engineering",
             "Machine Learning",
             "Artificial Intelligence",
-            "API Development",
+            "REST API Development",
             "Software Architecture"
         ]
 
@@ -30,82 +43,136 @@ class Developer:
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend Development
 
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-\
+### Frontend Development
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### Machine Learning & AI
 
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-\
+### Databases
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Database & Tools
+### Developer Tools
 
-
-
-\
-
-
----
-
-## Featured Projects
-
-| Project                                                                             | Description                                              | Technology     |
-| ----------------------------------------------------------------------------------- | -------------------------------------------------------- | -------------- |
-| [Django Turtle](https://github.com/Abiyu-Dev/Django-turtle)                         | A platform where users create and share turtle designs.  | Python, Django |
-| [Django Course Selling](https://github.com/Abiyu-Dev/Django-course-selling-project) | A course-selling application built with Django.          | Python, Django |
-| [Python Compiler](https://github.com/Abiyu-Dev/Python-Compiler-Using-Django)        | A Python compiler application built using Django.        | Python, Django |
-| [FunDocs](https://github.com/Abiyu-Dev/FunDocs)                                     | An AI research tool that analyzes sources.               | Python         |
-| [SketchFlip](https://github.com/Abiyu-Dev/SketchFlip)                               | An AI-powered hand-drawn flipbook animation application. | React, DRF     |
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## GitHub Statistics
+## 🚀 Featured Projects
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Abiyu-Dev&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Abiyu-Dev\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
-\</p>
+### 1. MedBridge
+Healthcare inventory management and coordination platform focused on reducing medicine and vaccine shortages, wastage, and improving facility-to-facility stock transfers.
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Abiyu-Dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Abiyu-Dev\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+**Technologies:** Python, Django REST Framework, AI, PostgreSQL.
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Abiyu-Dev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Abiyu-Dev\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+### 2. FunDocs
+An AI-powered research application designed to help users analyze information and sources.
 
----
+**Technologies:** Python, AI.
 
-## Currently Exploring
+### 3. SketchFlip
+An AI-powered hand-drawn flipbook animation application.
 
-- Building scalable backend architectures with Django REST Framework.
-- Developing and integrating machine learning models.
-- Working with AI-powered applications.
-- Improving database design and API performance.
-- Writing clean, maintainable, and reliable code.
+**Technologies:** React, Django REST Framework.
 
----
+### 4. Python Compiler Using Django
+A Python compiler application built with Django.
 
-## Connect With Me
+**Technologies:** Python, Django.
 
+### 5. Django Course Selling
+An online course-selling application built using Django.
 
+**Technologies:** Python, Django.
 
----
+### 6. Django Turtle
+A Django-based application for creating and sharing turtle designs.
 
-## Support My Work
-
-If you like my projects and want to support my development journey, consider buying me a coffee!
-
-\<p align="center">   \<a href="[https://buymeacoffee.com/abiyudev](https://buymeacoffee.com/abiyudev)">     \<img src="[https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge\&logo=buy-me-a-coffee\&logoColor=black)" alt="Buy Me A Coffee" />   \</a> \</p>
+**Technologies:** Python, Django.
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Build with purpose. Learn continuously. Improve every day."\</i>
-\</p>
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abiyu-Dev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abiyu-Dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abiyu-Dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abiyu-Dev&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+</p>
+
+---
+
+## 🎯 Currently Exploring
+
+- Advanced Django REST Framework development.
+- Machine Learning and model integration.
+- Artificial Intelligence and LLM applications.
+- Database optimization and PostgreSQL.
+- System architecture and scalable backend development.
+- API security and performance optimization.
+- Full-stack application development.
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Abiyu--Dev-181717?style=for-the-badge&logo=github)](https://github.com/Abiyu-Dev)
+
+---
+
+## ☕ Support My Work
+
+If you find my projects useful or enjoy what I build, consider supporting my development journey.
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/abiyudev)
+
+---
+
+<p align="center">
+  <i>"Build with purpose. Learn continuously. Improve every day."</i>
+</p>
