@@ -14,34 +14,6 @@ I enjoy solving real-world problems through software engineering, exploring mach
 
 ---
 
-## 🧑‍💻 About Me
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Abiyu Misganaw"
-        self.username = "Abiyu-Dev"
-        self.role = [
-            "Python Developer",
-            "Backend Developer",
-            "ML Developer"
-        ]
-        self.languages = ["Python", "JavaScript"]
-        self.backend = ["Django", "Django REST Framework"]
-        self.databases = ["PostgreSQL", "SQLite"]
-        self.interests = [
-            "Backend Engineering",
-            "Machine Learning",
-            "Artificial Intelligence",
-            "REST API Development",
-            "Software Architecture"
-        ]
-
-    def current_focus(self):
-        return "Building useful software and learning every day."
-```
-
----
 
 ## 🛠️ Tech Stack
 
@@ -59,11 +31,6 @@ class Developer:
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### Machine Learning & AI
 
@@ -106,20 +73,8 @@ An AI-powered hand-drawn flipbook animation application.
 
 **Technologies:** React, Django REST Framework.
 
-### 4. Python Compiler Using Django
-A Python compiler application built with Django.
 
-**Technologies:** Python, Django.
 
-### 5. Django Course Selling
-An online course-selling application built using Django.
-
-**Technologies:** Python, Django.
-
-### 6. Django Turtle
-A Django-based application for creating and sharing turtle designs.
-
-**Technologies:** Python, Django.
 
 ---
 
